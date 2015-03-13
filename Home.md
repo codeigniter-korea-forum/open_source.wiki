@@ -12,4 +12,4 @@
 
 [한글매뉴얼 1.7.3](http://www.cikorea.net/user_guide172/)
 
-[입문용 집필서 - 만들면서 배우는 CodeIgniter 프레임워크크](http://blog.yes24.com/lib/adon/View.aspx?blogid=1207735&goodsno=9279248&idx=16720&ADON_TYPE=B&regs=b)
+[입문용 집필서 - 만들면서 배우는 CodeIgniter 프레임워크](http://blog.yes24.com/lib/adon/View.aspx?blogid=1207735&goodsno=9279248&idx=16720&ADON_TYPE=B&regs=b)
